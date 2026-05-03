@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Creative Notification Panel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🔔 Notifications</h1>
+
+    <button id="toggleBtn">
+        Notifications <span id="count">3</span>
+    </button>
+
+    <div id="panel">
+
+        <div class="notification">
+            <span>📩 New message received</span>
+            <button class="close">✖</button>
+        </div>
+
+        <div class="notification">
+            <span>⚡ Server alert warning</span>
+            <button class="close">✖</button>
+        </div>
+
+        <div class="notification">
+            <span>✅ Task completed</span>
+            <button class="close">✖</button>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

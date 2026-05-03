@@ -1,0 +1,79 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Container */
+.container {
+    text-align: center;
+    color: white;
+}
+
+/* Button */
+#toggleBtn {
+    padding: 12px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 30px;
+    background: rgba(255,255,255,0.15);
+    color: white;
+    cursor: pointer;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+#toggleBtn:hover {
+    transform: scale(1.05);
+}
+
+/* Badge */
+#count {
+    background: #ff4757;
+    padding: 4px 10px;
+    border-radius: 50px;
+    margin-left: 8px;
+}
+
+/* Panel */
+#panel {
+    width: 320px;
+    margin-top: 20px;
+    display: none;
+}
+
+/* Notification Card */
+.notification {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: rgba(255,255,255,0.1);
+    margin: 12px 0;
+    padding: 15px;
+    border-radius: 15px;
+
+    backdrop-filter: blur(12px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+
+    transition: 0.3s;
+}
+
+/* Hover depth */
+.notification:hover {
+    transform: translateY(-5px) scale(1.02);
+}
+
+/* Close button */
+.close {
+    background: transparent;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
